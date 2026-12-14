@@ -12,19 +12,22 @@ window.PATCHER_CONFIG = {
 	expectedSize: 536870912,      /* 512 MB */
 	expectedCode: 'IMWE',         /* Boundless Black 2 のゲームコード（Definitive Edition も同じ） */
 
-	/* 判別結果の種類。def = Definitive Edition（日本語化なし）、d71 = 日本語化済み ver1.4.0 */
-	kinds: ['def', 'd71'],
-	latest: 'd71',
+	/* 判別結果の種類。def = Definitive Edition（日本語化なし）、d71 = 日本語化済み ver1.4.0、d72 = ver1.4.1 */
+	kinds: ['def', 'd71', 'd72'],
+	latest: 'd72',
 	bases: { def: { name: 'Definitive Edition（v1.1.0.5）', latestOnly: true } },
 
 	/* 画面に出す版の呼び方（id → 表示名） */
-	names: { d71: 'ver1.4.0' },
+	names: { d71: 'ver1.4.0', d72: 'ver1.4.1' },
 
 	versions: [
-		{ id: 'd71', label: 'ver1.4.0（最新）', file: 'boundless-black-2-definitive-jp-ver1.4.0.xdelta', out: 'bb2-jp-definitive-ver1.4.0.nds' }
+		{ id: 'd72', label: 'ver1.4.1（最新）', file: 'boundless-black-2-definitive-jp-ver1.4.1.xdelta', out: 'bb2-jp-definitive-ver1.4.1.nds' },
+		{ id: 'd71', label: 'ver1.4.0（旧版）', file: 'boundless-black-2-definitive-jp-ver1.4.0.xdelta', out: 'bb2-jp-definitive-ver1.4.0.nds' }
 	],
 
-	updates: {},
+	updates: {
+		d71: { to: 'd72', file: 'boundless-black-2-definitive-jp-ver1.4.0-to-ver1.4.1.xdelta', out: 'bb2-jp-definitive-ver1.4.1.nds' }
+	},
 
 	/* 本家を通さずに、直接 最新版を作れるROM（ゲームコード → パッチ）
 	   probes は固定位置の 32 バイト。全部一致したときだけ当てる（0x13583000 は出回っている不良ダンプと分けるため）。 */
@@ -32,9 +35,9 @@ window.PATCHER_CONFIG = {
 		IREJ: {
 			kind: 'b2jp',
 			name: '日本版『ポケットモンスター ブラック2』',
-			to: 'd71',
-			file: 'boundless-black-2-definitive-jp-ver1.4.0-from-jp-black2.xdelta',
-			out: 'bb2-jp-definitive-ver1.4.0.nds',
+			to: 'd72',
+			file: 'boundless-black-2-definitive-jp-ver1.4.1-from-jp-black2.xdelta',
+			out: 'bb2-jp-definitive-ver1.4.1.nds',
 			sizeText: '約79MB',
 			probes: [
 				{ offset: 0x0,        hex: '504f4b454d4f4e20423200004952454a303102000c0000000000000003000100' },
@@ -59,20 +62,24 @@ window.PATCHER_CONFIG = {
 		x: 'https://x.com/gonu_0646'
 	},
 
-	/* 測定元：Definitive Edition 原本（def）と、日本語化済み ver1.4.0（d71）の実ROM。
+	/* 測定元：Definitive Edition 原本（def）と、日本語化済み ver1.4.0（d71）・ver1.4.1（d72）の実ROM。
 	   最初の 2 個はテキストの表の位置で、未公開のビルドを d71 と取り違えないためのもの。 */
 	probes: [
 		{ offset: 0x3644e0,
 			def: '0000da04d4d3da0400642304cc837d040074b2089871e10800b4560940f4160c',
-			d71: '0000da04d4d3da0460632304a82d620430043f05980f5b0500b4560940f4160c' },
+			d71: '0000da04d4d3da0460632304a82d620430043f05980f5b0500b4560940f4160c',
+			d72: '0000da04d4d3da0460632304a02d620430043f05d80e5b0500b4560940f4160c' },
 		{ offset: 0x3645a0,
 			def: '00b43610ec3c421000a6bb0c24febb0c0054bc0c74a0bd0c00a2bd0c80acbe0c',
-			d71: '00b43610ec3c4210d03c0100289c01000054bc0c74a0bd0c00a2bd0c80acbe0c' },
+			d71: '00b43610ec3c4210d03c0100289c01000054bc0c74a0bd0c00a2bd0c80acbe0c',
+			d72: '00b43610ec3c4210d03c0100149c01000054bc0c74a0bd0c00a2bd0c80acbe0c' },
 		{ offset: 0x4236360,
 			def: '26222622001400fcfd0382020024fee3d8022202262226229020e0e213036d02',
-			d71: '4e415243feff000148ca3e0010000300425441468c0f0000f001000000000000' },
+			d71: '4e415243feff000148ca3e0010000300425441468c0f0000f001000000000000',
+			d72: '4e415243feff000140ca3e0010000300425441468c0f0000f001000000000000' },
 		{ offset: 0x4400000,
 			def: 'b673b59ef2f4c9a63dc7e8074dcf90852ad3f19b81dc86e7533dd6e9a14d5d6e',
-			d71: 'b478817346e48025f8e45194db1157f2955df25af96229a098b6a40665854b99' }
+			d71: 'b478817346e48025f8e45194db1157f2955df25af96229a098b6a40665854b99',
+			d72: 'f8e45194db1157f2955df25af96229a098b6a40665854b993e780273c02bddea' }
 	]
 };
