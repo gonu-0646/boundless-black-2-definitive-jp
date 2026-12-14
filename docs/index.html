@@ -583,7 +583,7 @@
 		<p>Pokémon Boundless Black 2 は magickappy 氏が制作した改造ROMで、Definitive Edition は Background_Border_33 氏による派生版です（<a href="https://rep0mancer.github.io/boundless-black-2-graf-keks-definitive-edition/" target="_blank" rel="noopener">配布ページ</a>）。この日本語化パッチは非公式のファンメイドです。</p>	</footer>
 </main>
 <noscript><p class="wrap">このページの利用には JavaScript が必要です。</p></noscript>
-<script src="patcher-config.js"></script>
+<script>document.write('<script src="patcher-config.js?t=' + Date.now() + '"><\/script>');</script>
 
 <script>
 /* ===== RomPatcher.js engine (BinFile + VCDIFF/xdelta decoder) — MIT License, see NOTICE ===== */
@@ -2911,7 +2911,7 @@ async function detectRomKind(romBlob, kinds) {
 		setStatus(verifyStatus, null);
 		setBarIndeterminate();
 		setProgressText(loadingText);
-		fetch(plan.file).then(function (resp) {
+		fetch(plan.file, { cache: 'no-cache' }).then(function (resp) {
 			if (!resp.ok) throw new Error('パッチファイルの読み込みに失敗しました（HTTP ' + resp.status + '）');
 			return resp.arrayBuffer();
 		}).then(function (patchBuf) {
