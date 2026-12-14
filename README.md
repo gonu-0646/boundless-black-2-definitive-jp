@@ -16,8 +16,6 @@ Discordサーバー「BB2 FOR JP」でも、不具合の報告や質問、雑談
 
 ブラウザだけで当てられる **Webパッチャー** がかんたんです。ROMを選んでボタンを押すだけで、ROMがどこかにアップロードされることはありません。
 
-- Webパッチャー：https://gonu-0646.github.io/boundless-black-2-definitive-jp/
-
 持っているROMによって、やり方が少し変わります。
 
 ### 日本版『ブラック2』のROMを持っている人
