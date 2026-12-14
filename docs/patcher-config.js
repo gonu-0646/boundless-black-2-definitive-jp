@@ -60,8 +60,11 @@ window.PATCHER_CONFIG = {
 	},
 
 	/* 測定元：Definitive Edition 原本（def）と、日本語化済み ver1.4.0（d71）の実ROM。
-	   1 個目はタイトル画面の版の表記で、未公開のビルドを d71 と取り違えないためのもの。 */
+	   最初の 2 個はテキストの表の位置で、未公開のビルドを d71 と取り違えないためのもの。 */
 	probes: [
+		{ offset: 0x3644e0,
+			def: '0000da04d4d3da0400642304cc837d040074b2089871e10800b4560940f4160c',
+			d71: '0000da04d4d3da0460632304a82d620430043f05a8105b0500b4560940f4160c' },
 		{ offset: 0x3645a0,
 			def: '00b43610ec3c421000a6bb0c24febb0c0054bc0c74a0bd0c00a2bd0c80acbe0c',
 			d71: '00b43610ec3c4210d03c0100289c01000054bc0c74a0bd0c00a2bd0c80acbe0c' },
