@@ -23,6 +23,7 @@ Discordサーバー「BB2 FOR JP」でも、不具合の報告や質問、雑談
 ### 日本版『ブラック2』のROMを持っている人
 
 1. Webパッチャーに日本版のROMを入れて、ボタンを押す
+   - Webパッチャー：https://gonu-0646.github.io/boundless-black-2-definitive-jp/
 
 これだけです。Definitive Edition のROMを作る必要はありません（パッチが約79MBあるので、読み込みに少し時間がかかります）。
 
@@ -31,6 +32,7 @@ Discordサーバー「BB2 FOR JP」でも、不具合の報告や質問、雑談
 1. Definitive Edition の配布ページに US版のROMを入れて、Definitive Edition のROMを作る
    - 配布ページ：https://rep0mancer.github.io/boundless-black-2-graf-keks-definitive-edition/
 2. できたROMを Webパッチャーに入れて、ボタンを押す
+   - Webパッチャー：https://gonu-0646.github.io/boundless-black-2-definitive-jp/
 
 ### 使えるROM
 
