@@ -1,0 +1,122 @@
+# Pokémon Boundless Black 2 Definitive Edition 日本語化パッチ
+
+**Pokémon Boundless Black 2 Definitive Edition**（Background_Border_33 氏が制作した、Boundless Black 2 の派生版 ROM）の非公式日本語化パッチです。自分が日本語で遊びたくて作ったので、せっかくなので置いておきます。
+
+- 最新版：**ver1.4.0**（Definitive Edition **v1.1.0.5** 対応）
+- 配布しているのはパッチファイル（.xdelta）だけです。ROM本体は入っていません
+
+> [!IMPORTANT]
+> これは **Definitive Edition 専用** です。本家 Boundless Black 2（v1.1.0 など）には当てられません。本家用の日本語化は別のリポジトリです。
+> - https://github.com/gonu-0646/boundless-black-2-jp
+
+Discordサーバー「BB2 FOR JP」でも、不具合の報告や質問、雑談を受け付けています
+- https://discord.gg/praDaE3XXb
+
+## 当て方
+
+ブラウザだけで当てられる **Webパッチャー** がかんたんです。ROMを選んでボタンを押すだけで、ROMがどこかにアップロードされることはありません。
+
+- Webパッチャー：https://gonu-0646.github.io/boundless-black-2-definitive-jp/
+
+持っているROMによって、やり方が少し変わります。
+
+### 日本版『ブラック2』のROMを持っている人
+
+1. Webパッチャーに日本版のROMを入れて、ボタンを押す
+
+これだけです。Definitive Edition のROMを作る必要はありません（パッチが約79MBあるので、読み込みに少し時間がかかります）。
+
+### US版『ブラック2』のROMを持っている人
+
+1. Definitive Edition の配布ページに US版のROMを入れて、Definitive Edition のROMを作る
+   - 配布ページ：https://rep0mancer.github.io/boundless-black-2-graf-keks-definitive-edition/
+2. できたROMを Webパッチャーに入れて、ボタンを押す
+
+### 使えるROM
+
+どちらも **自分で吸い出した、無改造のROM** を元にしてください。
+
+| ROM | CRC32 |
+|---|---|
+| 日本版『ポケットモンスター ブラック2』（Rev 1） | **29C68B2B** |
+| US版『Pokémon Black Version 2』 | **D4427FD1** |
+| Definitive Edition のROM（配布ページで作ったもの） | **7374B69C** |
+
+日本版から作っても、Definitive Edition から作っても、できあがるROMはまったく同じです。
+
+> [!NOTE]
+> 512MBのROMを扱うので、一部のスマホではメモリ不足で失敗することがあります。PCがおすすめです。
+
+<details>
+<summary>手動でパッチを当てたい人へ</summary>
+
+[Releases](https://github.com/gonu-0646/boundless-black-2-definitive-jp/releases) から、持っているROMに合ったパッチをダウンロードして当ててください。
+
+| 当てるROM | パッチファイル |
+|---|---|
+| 日本版『ブラック2』 | `boundless-black-2-definitive-jp-ver1.4.0-from-jp-black2.xdelta` |
+| Definitive Edition（v1.1.0.5） | `boundless-black-2-definitive-jp-ver1.4.0.xdelta` |
+
+使えるツールの例
+
+- **Delta Patcher**（Windows / Mac / Linux）：「Original file」にROM、「XDelta patch」にパッチを指定して「Apply patch」
+- **xdelta UI**（Windows）
+- コマンドライン：`xdelta3 -d -s 元のROM パッチファイル 出力.nds`
+
+</details>
+
+## セーブデータについて
+
+- Definitive Edition のセーブは、日本語化したROMでそのまま続きから遊べることを確認しています
+- 逆に、日本語化したROMで進めたセーブを元の Definitive Edition に戻して使えるかは、確認できていません
+- エミュレータはROMと同じ名前のセーブを読み込むので、**ROMとセーブのファイル名をそろえてください**（例：`bb2-jp-definitive-ver1.4.0.nds` と `bb2-jp-definitive-ver1.4.0.sav`）
+- 念のため、セーブのバックアップを取ってからにしてください
+
+## 日本語にしたところ
+
+本家 Boundless Black 2 の日本語化（ver1.4.0）と同じ内容に加えて、Definitive Edition で増えたところも日本語にしています。
+
+- 追加された技 64 個（名前と説明文）
+- EV・個体値・性格・とくせい・ボール・すがたなどを変えるメニューの文章
+- EV の編集画面
+- キャッチ画面（「ねらう」「なげる」など）
+- 技の相性の表示
+- タイトル画面に「FOR JP」と「DEFINITIVE」、バージョンが出ます
+
+追加された技の名前と説明文は、公式にある技は公式の名前・説明文にしています。公式の日本語がない技は、公式の雰囲気に合わせて自分で付けた**仮の名前と説明**です。
+
+| 英語名 | 日本語名（仮） |
+|---|---|
+| Aqua Fang | みずのキバ |
+| Soul Robbery | ソウルスティール |
+| Forbidden Spell | きんだんのじゅもん |
+| Sonic Slash | ソニックブレード |
+| Draco Barrage | ドラゴンバラージ |
+
+Definitive Edition が効果を変えている技（ダークホール・ときのほうこう・サイコノイズ）は、公式の文を効果に合わせて直してあります。
+
+## まだできていないところ
+
+- スタッフクレジットは英語のままです
+- 一部の言葉は、ひらがなのまま残っています
+- 本家版の日本語化に入っている「回復アイテムを全種類持てるようにする」は、Definitive Edition 版には入っていません
+- **Definitive Edition v1.1.0.5 専用**です。Definitive Edition がアップデートされたら、そのバージョンには当てられません
+
+変な翻訳や表示のおかしいところが残っているかもしれません。見つけたら教えてもらえると直せるかもしれません。
+
+## 更新履歴
+
+<details>
+<summary>ver1.4.0</summary>
+
+- 最初の公開版です（本家版の ver1.4.0 と同じ内容を土台にしています）
+- Definitive Edition で追加された技・メニュー・画面を日本語にしました
+
+</details>
+
+## クレジット
+
+- **Boundless Black 2** © magickappy
+  - 公式サイト：https://pokemonboundlessblack2.com/
+- **Definitive Edition** © Background_Border_33
+  - 配布ページ：https://rep0mancer.github.io/boundless-black-2-graf-keks-definitive-edition/
