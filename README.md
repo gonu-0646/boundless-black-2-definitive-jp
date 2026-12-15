@@ -2,7 +2,7 @@
 
 **Pokémon Boundless Black 2 Definitive Edition**（Background_Border_33 氏が制作した、Boundless Black 2 の派生版 ROM）の非公式日本語化パッチです。自分が日本語で遊びたくて作ったので、せっかくなので置いておきます。
 
-- 最新版：**ver1.4.1**（Definitive Edition **v1.1.0.5** 対応）
+- 最新版：**ver1.4.2**（Definitive Edition **v1.1.0.5** 対応）
 - 配布しているのはパッチファイル（.xdelta）だけです。ROM本体は入っていません
 
 > [!IMPORTANT]
@@ -54,8 +54,8 @@ Discordサーバー「BB2 FOR JP」でも、不具合の報告や質問、雑談
 
 | 当てるROM | パッチファイル |
 |---|---|
-| 日本版『ブラック2』 | `boundless-black-2-definitive-jp-ver1.4.1-from-jp-black2.xdelta` |
-| Definitive Edition（v1.1.0.5） | `boundless-black-2-definitive-jp-ver1.4.1.xdelta` |
+| 日本版『ブラック2』 | `boundless-black-2-definitive-jp-ver1.4.2-from-jp-black2.xdelta` |
+| Definitive Edition（v1.1.0.5） | `boundless-black-2-definitive-jp-ver1.4.2.xdelta` |
 
 使えるツールの例
 
@@ -69,12 +69,12 @@ Discordサーバー「BB2 FOR JP」でも、不具合の報告や質問、雑談
 
 - Definitive Edition のセーブは、日本語化したROMでそのまま続きから遊べることを確認しています
 - 逆に、日本語化したROMで進めたセーブを元の Definitive Edition に戻して使えるかは、確認できていません
-- エミュレータはROMと同じ名前のセーブを読み込むので、**ROMとセーブのファイル名をそろえてください**（例：`bb2-jp-definitive-ver1.4.1.nds` と `bb2-jp-definitive-ver1.4.1.sav`）
+- エミュレータはROMと同じ名前のセーブを読み込むので、**ROMとセーブのファイル名をそろえてください**（例：`bb2-jp-definitive-ver1.4.2.nds` と `bb2-jp-definitive-ver1.4.2.sav`）
 - 念のため、セーブのバックアップを取ってからにしてください
 
 ## 日本語にしたところ
 
-本家 Boundless Black 2 の日本語化（ver1.4.1）と同じ内容に加えて、Definitive Edition で増えたところも日本語にしています。
+本家 Boundless Black 2 の日本語化（ver1.4.2）と同じ内容に加えて、Definitive Edition で増えたところも日本語にしています。
 
 - 追加された技 64 個（名前と説明文）
 - EV・個体値・性格・とくせい・ボール・すがたなどを変えるメニューの文章
@@ -105,6 +105,14 @@ Definitive Edition が効果を変えている技（ダークホール・とき�
 変な翻訳や表示のおかしいところが残っているかもしれません。見つけたら教えてもらえると直せるかもしれません。
 
 ## 更新履歴
+
+<details>
+<summary>ver1.4.2</summary>
+
+- メガシンカのときの文を、本家ポケモンと同じ言い回しにしました（「〇〇の　〇〇ナイトと　トレーナー名の　キーストーンが　反応した！」）
+- わざ忘れの画面とつよさ画面で、名前と性別マークやタイプ札が重なっていたのを直しました
+
+</details>
 
 <details>
 <summary>ver1.4.1</summary>
